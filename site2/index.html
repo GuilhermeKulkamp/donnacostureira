@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Donna Costureira</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (ícones) -->
+  <script src="https://kit.fontawesome.com/a2e0e9f6f0.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====== Header / Navegação ====== -->
+  <header class="header">
+    <div class="container nav-container">
+      <h1 class="logo">Donna Costureira</h1>
+
+      <!-- Navegação (desktop) -->
+      <nav class="nav" id="nav-menu" aria-label="Main Navigation">
+        <ul>
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botão menu sanduíche (mobile) -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+        <i class="fas fa-bars" aria-hidden="true"></i> =
+      </button>
+    </div>
+  </header>
+
+  <!-- ====== Hero Section (ocupa toda a tela) ====== -->
+  <section class="hero" id="hero">
+    <div class="hero-content fade-in">
+      <div class="hero-text slide-up">
+        <h2>Vista-se de <span>quem você é</span></h2>
+        <p class="hero-lead">Cada ponto reflete sua essência. Cada ajuste valoriza sua autoestima. Porque a roupa certa transforma o dia.</p>
+        <a href="https://wa.me/5522997699958" target="_blank" class="btn-whatsapp" aria-label="Fale no WhatsApp">
+          <i class="fab fa-whatsapp" aria-hidden="true"></i> Fale comigo no WhatsApp
+        </a>
+      </div>
+  </section>
+
+  <!-- ====== Sobre o Ateliê ====== -->
+  <section class="sobre" id="sobre">
+    <div class="container sobre-container fade-in">
+      <header class="section-head">
+        <h3>Sobre o Ateliê</h3>
+        <p class="section-subtitle">Conheça nossa história e nossos valores</p>
+      </header>
+
+      <div class="sobre-content">
+        <div class="sobre-text slide-left">
+          <p>
+            Sou apaixonada por transformar tecidos em expressão. Cada peça que passa pelas minhas mãos recebe atenção especial,
+            porque acredito que o cuidado com os detalhes faz toda a diferença.
+          </p>
+          <p>
+            No meu ateliê, localizado em Cabo Frio, trabalho com dedicação para que suas roupas reflitam exatamente quem você é.
+            Seja um ajuste delicado, um conserto criterioso ou uma peça sob medida, meu compromisso é com a qualidade e com a sua satisfação.
+          </p>
+          <p>
+            Mais do que costura, ofereço um atendimento acolhedor e profissional, valorizando cada cliente e cada história que chega até aqui.
+          </p>
+
+          <div class="sobre-qualidades">
+            <span><i class="fas fa-star"></i> Qualidade — Acabamentos impecáveis</span>
+            <span><i class="fas fa-heart"></i> Cuidado — Atenção aos detalhes</span>
+          </div>
+        </div>
+
+        <div class="sobre-media slide-right">
+          <!-- placeholder da foto do lado esquerdo (manter posição como na imagem) -->
+          <img src="https://placehold.co/600x400?text=Foto+Costurando" alt="Costurando no ateliê">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Serviços ====== -->
+  <section class="servicos" id="servicos">
+    <div class="container servicos-container fade-in">
+      <header class="section-head">
+        <h3>Serviços</h3>
+        <p class="section-subtitle">Do mais simples ao mais elaborado</p>
+      </header>
+
+      <div class="servicos-content">
+        <div class="servico-card slide-up">
+          <i class="fas fa-cut" aria-hidden="true"></i>
+          <h4>Ajustes</h4>
+          <p>Bainhas, cinturas, mangas e muito mais. Suas roupas com o caimento perfeito.</p>
+        </div>
+
+        <div class="servico-card slide-up">
+          <i class="fas fa-needle" aria-hidden="true"></i>
+          <h4>Consertos</h4>
+          <p>Reparos delicados e invisíveis. Devolvemos a vida às suas peças favoritas.</p>
+        </div>
+
+        <div class="servico-card slide-up">
+          <i class="fas fa-gem" aria-hidden="true"></i>
+          <h4>Customizações</h4>
+          <p>Transforme suas roupas com bordados, aplicações e detalhes exclusivos.</p>
+        </div>
+
+        <div class="servico-card slide-up">
+          <i class="fas fa-ruler" aria-hidden="true"></i>
+          <h4>Sob Medida</h4>
+          <p>Peças únicas, criadas especialmente para você. Do rascunho à realidade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Depoimentos ====== -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="container depo-container fade-in">
+      <header class="section-head">
+        <h3>O que dizem</h3>
+        <p class="section-subtitle">Satisfação de quem confia no nosso trabalho</p>
+      </header>
+
+      <div class="depoimentos-content">
+        <div class="depo-card slide-up">
+          <p>“Profissionalismo impecável! Meu vestido de festa ficou perfeito. A Donna entende exatamente o que a gente quer.”</p>
+          <span>— Maria Silva</span>
+        </div>
+
+        <div class="depo-card slide-up">
+          <p>“Achei que minha calça favorita estava perdida, mas ela fez um conserto invisível. Parece nova!”</p>
+          <span>— Ana Costa</span>
+        </div>
+
+        <div class="depo-card slide-up">
+          <p>“Fiz alguns ternos sob medida e o resultado superou minhas expectativas. Recomendo muito!”</p>
+          <span>— João Mendes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Contato / Vamos conversar ====== -->
+  <section class="contato" id="contato">
+    <div class="container contato-container fade-in">
+      <header class="section-head">
+        <h3>Vamos conversar?</h3>
+        <p class="section-subtitle">Visite o ateliê ou envie uma mensagem</p>
+      </header>
+
+      <div class="contato-content">
+        <div class="contato-info slide-left">
+          <p>Estou aqui para atender você. Agende uma visita ou peça um orçamento pelo WhatsApp.</p>
+
+          <div class="contato-cards">
+            <div class="contato-card">
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+              <div>
+                <strong>Endereço</strong>
+                <p>Av. Nossa Senhora da Assunção, 706, sala 2 — São Bento, Cabo Frio/RJ, CEP 28906-200</p>
+              </div>
+            </div>
+
+            <div class="contato-card">
+              <i class="fas fa-clock" aria-hidden="true"></i>
+              <div>
+                <strong>Horário</strong>
+                <p>Segunda a Quinta-feira, das 10:00 às 17:00</p>
+              </div>
+            </div>
+
+            <div class="contato-card">
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              <div>
+                <strong>Contato</strong>
+                <a href="https://wa.me/5522997699958" target="_blank" class="btn-whatsapp">WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contato-media slide-right">
+          <!-- placeholder do mapa (lado direito) -->
+          <img src="https://placehold.co/600x400?text=Mapa+do+Ateli%C3%AA" alt="Mapa do ateliê">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer class="footer">
+    <div class="container">
+      <p>Donna Costureira<br>Ateliê de Costura — Cabo Frio/RJ</p>
+      <small>© 2025 Donna Costureira. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <!-- ====== Scripts: menu mobile + animações (IntersectionObserver) ====== -->
+  <script>
+    // Menu sanduíche (mobile)
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    // IntersectionObserver para ativar animações (fade/slide)
+    const animated = document.querySelectorAll('.fade-in, .slide-up, .slide-left, .slide-right');
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          // se quiser que a animação aconteça apenas uma vez, unobserve:
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.18 });
+
+    animated.forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
