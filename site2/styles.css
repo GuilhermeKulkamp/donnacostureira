@@ -1,0 +1,260 @@
+/* =========================
+   VARIÁVEIS DE COR E FONTE
+========================= */
+:root{
+  --color-primary: #B08B67; /* principal - tons terrosos */
+  --color-secondary: #EDE5D8; /* bege claro */
+  --color-accent: #A7C49C; /* verde suave */
+  --color-text: #4B3E2B; /* marrom escuro */
+  --color-bg: #FFFFFF;
+  --color-muted: #F7F3EE;
+
+  --font-title: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+/* =========================
+   RESET E BASE
+========================= */
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0
+}
+
+html,body{
+  height:100%
+}
+
+body{
+  font-family:var(--font-body);
+  color:var(--color-text);
+  background:var(--color-bg);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* rolagem suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* images */
+img{
+  max-width:100%;
+  display:block;
+  border-radius:10px
+}
+
+/* container */
+.container{width:90%;max-width:1200px;margin:0 auto;padding:0 1rem}
+
+/* =========================
+   HEADER FIXO
+========================= */
+.header{
+  position:fixed;top:0;left:0;right:0;
+  background:rgba(255,255,255,0.92);
+  backdrop-filter:blur(6px);
+  z-index:1000;
+  box-shadow:0 1px 6px rgba(0,0,0,0.08);
+}
+
+.nav-container{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:1rem 0;
+}
+
+/* logo */
+.logo{
+  font-family:var(--font-title);
+  font-size:1.5rem;color:var(--color-primary);
+}
+
+/* nav links */
+.nav ul{
+  display:flex;gap:1.25rem;list-style:none;align-items:center;
+}
+
+.nav a{
+  text-decoration:none;color:var(--color-text);transition:color .25s;
+}
+.nav a:hover{color:var(--color-primary)}
+
+/* menu toggle (mobile) */
+.menu-toggle{
+  display:none;background:none;border:0;font-size:1.25rem;cursor:pointer;
+}
+
+/* =========================
+   HERO (OCUPA 100% DA TELA)
+========================= */
+.hero{
+/*  background:var(--color-bg); */
+  background: url('https://placehold.co/1920x800?text=Imagem+do+Ateli%C3%AA') center/cover no-repeat;
+  min-height:90vh; /* ocupa toda a altura da viewport */
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align: center;
+  color: var(--color-text);
+  padding-top:4.5rem; /* espaço para o header fixo */
+}
+
+.hero-content{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:2rem;
+  width:90%;
+  max-width:1200px;
+  flex-wrap:wrap;
+}
+
+/* texto hero */
+.hero-text{flex:1;min-width:260px}
+.hero-text h2{
+  font-family:var(--font-title);
+  font-size:2.2rem;
+  color:var(--color-text);
+  line-height:1.05;
+}
+.hero-text h2 span{color:var(--color-primary);font-style:italic}
+.hero-lead{margin:1rem 0 1.6rem;color:#5b4f40;}
+
+/* media hero (imagem) */
+.hero-media{flex:1;min-width:300px}
+.hero-media img{width:100%;height:auto;border-radius:14px;object-fit:cover;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+
+/* botão whatsapp */
+.btn-whatsapp{
+  display:inline-flex;align-items:center;gap:.6rem;
+  background:var(--color-accent);color:#fff;padding:.75rem 1.1rem;border-radius:8px;text-decoration:none;
+  box-shadow:0 4px 10px rgba(0,0,0,0.06);transition:transform .18s,box-shadow .18s;
+}
+.btn-whatsapp:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,0.08)}
+
+/* =========================
+   SEÇÕES: cabeçalho (título+subtítulo)
+========================= */
+.section-head{text-align:center;margin-bottom:2rem}
+.section-head h3{
+  font-family:var(--font-title);
+  font-size:1.6rem;color:var(--color-primary);margin-bottom:.35rem;
+}
+.section-subtitle{color:#7a6b57;font-size:0.98rem}
+
+/* =========================
+   SOBRE (USANDO FLEX, mantendo imagem à direita)
+========================= */
+.sobre{padding:4.5rem 0}
+.sobre-container{ /* container já aplicado */
+  display:flex;flex-direction:column;gap:1.5rem;
+}
+.sobre-content{
+  display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;
+}
+.sobre-text{flex:1;min-width:260px}
+.sobre-media{flex:1;min-width:260px}
+
+/* qualidade badges */
+.sobre-qualidades{margin-top:1rem;display:flex;gap:1rem;flex-wrap:wrap;color:var(--color-accent)}
+.sobre-qualidades span{display:inline-flex;align-items:center;gap:.5rem}
+
+/* =========================
+   SERVIÇOS (flex em vez de grid)
+========================= */
+.servicos{background:var(--color-secondary);padding:4.5rem 0}
+.servicos-container{display:flex;flex-direction:column;gap:1.25rem}
+.servicos-content{
+  display:flex;flex-wrap:wrap;gap:1.25rem;align-items:stretch;justify-content:space-between;
+}
+
+/* cada card ocupa ~48% em telas médias e 100% em mobile */
+.servico-card{
+  background:var(--color-bg);padding:1.6rem;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.04);
+  flex:1 1 220px;min-width:220px;max-width:48%;
+  display:flex;flex-direction:column;gap:.8rem;
+}
+.servico-card i{font-size:1.6rem;color:var(--color-primary)}
+
+/* =========================
+   DEPOIMENTOS (flex)
+========================= */
+.depoimentos{padding:4.5rem 0}
+.depo-container{display:flex;flex-direction:column;gap:1rem}
+.depoimentos-content{
+  display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;
+}
+.depo-card{
+  background:var(--color-muted);padding:1.2rem;border-radius:10px;font-style:italic;
+  flex:1 1 260px;min-width:220px;max-width:32%;
+}
+
+/* =========================
+   CONTATO (flex; mapa à direita)
+========================= */
+.contato{background:var(--color-secondary);padding:4.5rem 0}
+.contato-container{display:flex;flex-direction:column;gap:1rem}
+.contato-content{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;
+}
+.contato-info{flex:1;min-width:260px}
+.contato-media{flex:1;min-width:260px}
+.contato-cards{display:flex;flex-direction:column;gap:.8rem;margin-top:1rem}
+.contato-card{display:flex;gap:.8rem;align-items:flex-start;background:var(--color-bg);padding:.9rem;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.04)}
+.contato-card i{color:var(--color-primary)}
+
+/* =========================
+   FOOTER
+========================= */
+.footer{padding:2rem 0;background:var(--color-muted);text-align:center;font-size:0.9rem}
+
+/* =========================
+   ANIMAÇÕES (fade + slide)
+========================= */
+.fade-in, .slide-up, .slide-left, .slide-right { opacity:0; transform: translateY(18px); transition: all .7s cubic-bezier(.2,.9,.2,1); }
+.slide-left{ transform: translateX(-28px); }
+.slide-right{ transform: translateX(28px); }
+.show{ opacity:1; transform: translate(0); }
+
+/* botões/hover */
+.btn-whatsapp, .servico-card:hover { transition:all .18s ease; }
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (min-width:768px){
+  /* header: manter menu visível */
+  .menu-toggle{ display:none }
+  .nav ul{ display:flex }
+
+  /* sobre: lado-a-lado */
+  .sobre-container{flex-direction:column}
+  .sobre-content{flex-direction:row}
+
+  /* serviços: cards 2 por linha */
+  .servico-card{ max-width:48% }
+
+  /* depoimentos: 3 por linha */
+  .depo-card{ max-width:32% }
+}
+
+@media (max-width:767px){
+  /* menu sanduíche */
+  .nav ul{ display:none; position:absolute; top:64px; right:12px; background:var(--color-bg); padding:1rem; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.08) }
+  .nav.active ul{ display:flex; flex-direction:column; gap:.6rem; width:220px }
+
+  .menu-toggle{ display:block }
+
+  /* hero vertical */
+  .hero-content{ flex-direction:column; text-align:center; padding:1rem 0; }
+  .hero-text{ order:1 }
+  .hero-media{ order:2 }
+
+  /* serviços & depoimentos: pilha vertical */
+  .servico-card, .depo-card { max-width:100% ; flex-basis:100% }
+  .contato-content{ flex-direction:column }
+}
+
